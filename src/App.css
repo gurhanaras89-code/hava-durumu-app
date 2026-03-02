@@ -1,38 +1,67 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Genel Arka Plan */
+body {
+  background-color: #1e293b; /* Koyu lacivert */
+  margin: 0;
+  font-family: 'Inter', sans-serif;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  min-height: 100vh;
+  color: #f8fafc;
+}
+
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 800px;
+}
+
+/* Başlık */
+h1 {
+  font-weight: 300;
+  margin-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+/* Şehir Seçici (Dropdown) */
+.city-select {
+  background-color: #334155;
   color: white;
+  border: 1px solid #475569;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 3rem;
+  transition: all 0.3s ease;
+  outline: none;
 }
 
-.App-link {
-  color: #61dafb;
+.city-select:hover {
+  background-color: #475569;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Kartların Dizilimi */
+.weather-grid {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
 }
+
+/* Tekil Hava Durumu Kartı */
+.weather-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px); /* Hafif cam efekti */
+  padding: 20px;
+  border-radius: 20px;
+  width: 120px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Bugünün Kartı (Öne Çıkan) */
+.weather-card.today {
+  background: rgba(59, 130, 246, 0.2); /* Mavi tonlu */
+  border: 1px solid #3b82f6; }
+  
